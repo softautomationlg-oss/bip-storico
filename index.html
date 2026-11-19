@@ -1,11 +1,11 @@
 <!doctype html><html lang='it'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Storico previsioni</title><style>body{font-family:system-ui,Segoe UI,Arial,sans-serif;margin:0;background:#fafafa;color:#1b1b1b}main{max-width:980px;margin:0 auto;padding:16px}h1{font-size:22px}h2{font-size:17px;margin-top:28px}.warn{background:#fff4e5;border-left:4px solid #e08a00;padding:10px 12px}table{border-collapse:collapse;width:100%;font-size:13px;background:#fff}th,td{border:1px solid #ddd;padding:5px 7px;text-align:left}th{background:#f0f0f0}.wrap{overflow-x:auto}code{font-size:12px}@media (prefers-color-scheme:dark){body{background:#151515;color:#e6e6e6}table{background:#1e1e1e}th{background:#2a2a2a}th,td{border-color:#333}.warn{background:#3a2a10}}</style></head><body><main><h1>Storico verificabile delle previsioni</h1>
-<p>Aggiornato: 2026-11-16T18:24:25Z (UTC). Tutte le previsioni registrate prima del calcio d'inizio, comprese quelle sbagliate. Scarica: <a href='storico.csv'>storico completo (CSV)</a> · <a href='integrita.csv'>catena di integrità</a>.</p>
+<p>Aggiornato: 2026-11-19T17:19:33Z (UTC). Tutte le previsioni registrate prima del calcio d'inizio, comprese quelle sbagliate. Scarica: <a href='storico.csv'>storico completo (CSV)</a> · <a href='integrita.csv'>catena di integrità</a>.</p>
 <p class='warn'>Sperimentale: nessun vantaggio sul mercato è dimostrato. Non è un invito a scommettere. Gioco vietato ai minori di 18 anni.</p>
-<h2>Test pre-registrato: il modello batte il mercato?</h2><p>Partite con esito 1062/1000. <b>Decisione:</b> NON dimostrato che il modello sia migliore del mercato.</p>
+<h2>Test pre-registrato: il modello batte il mercato?</h2><p>Partite con esito 1063/1000. <b>Decisione:</b> NON dimostrato che il modello sia migliore del mercato.</p>
 <h2>Riepilogo</h2><div class='wrap'><table><tr><th>Prodotto</th><th>Valutate</th><th>In attesa</th><th>RPS modello</th><th>Confronto con</th><th>Differenza modello − benchmark</th><th>Lettura</th></tr>
-<tr><td>Probabilità 22 divisioni (Dixon-Coles congelato, solo registro)</td><td>1062</td><td>1</td><td>0.209 [0.203; 0.216]</td><td>mercato pre-partita (senza margine)</td><td>0.009 [0.005; 0.013]</td><td>modello PEGGIORE del benchmark (IC 95% interamente sopra 0)</td></tr>
+<tr><td>Probabilità 22 divisioni (Dixon-Coles congelato, solo registro)</td><td>1063</td><td>0</td><td>0.209 [0.203; 0.216]</td><td>mercato pre-partita (senza margine)</td><td>0.009 [0.005; 0.013]</td><td>modello PEGGIORE del benchmark (IC 95% interamente sopra 0)</td></tr>
 <tr><td>Probabilità Serie A / Premier League (Dixon-Coles congelato, demo)</td><td>110</td><td>0</td><td>0.204 [0.185; 0.227]</td><td>mercato pre-partita (senza margine)</td><td>0.011 [-0.002; 0.024]</td><td>nessuna differenza dimostrata (IC 95% comprende 0)</td></tr>
-<tr><td>Probabilità nazionali (configurazione NAT-2, demo)</td><td>122</td><td>18</td><td>0.173 [0.152; 0.195]</td><td>distribuzione uniforme (nessuna quota disponibile)</td><td>-0.062 [-0.089; -0.033]</td><td>modello MIGLIORE del benchmark (IC 95% interamente sotto 0)</td></tr>
+<tr><td>Probabilità nazionali (configurazione NAT-2, demo)</td><td>138</td><td>2</td><td>0.172 [0.153; 0.191]</td><td>distribuzione uniforme (nessuna quota disponibile)</td><td>-0.063 [-0.086; -0.038]</td><td>modello MIGLIORE del benchmark (IC 95% interamente sotto 0)</td></tr>
 </table></div><p>RPS: più basso = meglio. Differenza negativa = modello migliore del benchmark.</p>
 <h2>Integrità dei registri</h2><div class='wrap'><table><tr><th>Registro</th><th>Righe</th><th>Testa SHA-256</th><th>Controllo</th></tr>
 <tr><td>demo_serie_a_pl</td><td>110</td><td><code>cbdc97ad69907849f76ab7d32c37091e83bf138796b228641aae6f6385ec87eb</code></td><td>OK</td></tr>
@@ -14,25 +14,25 @@
 <tr><td>modello_multilega</td><td>1079</td><td><code>6f2b6b9624e68f59fb9d53ae9ac94359b487cd953ba9c3f5c26df0856586bf28</code></td><td>OK</td></tr>
 </table></div>
 <h2>Ultime 300 previsioni</h2><div class='wrap'><table><tr><th>Calcio d'inizio (UTC)</th><th>Competizione</th><th>Partita</th><th>1</th><th>X</th><th>2</th><th>Esito</th><th>Stato</th><th>RPS</th></tr>
-<tr><td>2026-11-17T19:45:00Z</td><td>UEFA Nations League B</td><td>Israel – Austria</td><td>0.250</td><td>0.223</td><td>0.525</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-11-17T19:45:00Z</td><td>UEFA Nations League B</td><td>Bosnia and Herzegovina – Romania</td><td>0.371</td><td>0.291</td><td>0.337</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-11-17T19:45:00Z</td><td>UEFA Nations League B</td><td>Ukraine – Georgia</td><td>0.520</td><td>0.260</td><td>0.218</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-11-17T19:45:00Z</td><td>UEFA Nations League A</td><td>Denmark – Norway</td><td>0.473</td><td>0.247</td><td>0.278</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-11-17T19:45:00Z</td><td>UEFA Nations League A</td><td>Wales – Portugal</td><td>0.133</td><td>0.234</td><td>0.632</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-11-17T19:45:00Z</td><td>UEFA Nations League B</td><td>Hungary – Northern Ireland</td><td>0.466</td><td>0.323</td><td>0.210</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-11-17T19:45:00Z</td><td>UEFA Nations League B</td><td>Poland – Sweden</td><td>0.418</td><td>0.248</td><td>0.332</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-11-17T19:45:00Z</td><td>UEFA Nations League B</td><td>Republic of Ireland – Kosovo</td><td>0.397</td><td>0.329</td><td>0.273</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-11-16T19:45:00Z</td><td>UEFA Nations League D</td><td>Gibraltar – Malta</td><td>0.157</td><td>0.295</td><td>0.546</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-11-16T19:45:00Z</td><td>UEFA Nations League A</td><td>Germany – Netherlands</td><td>0.463</td><td>0.232</td><td>0.303</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-11-16T19:45:00Z</td><td>UEFA Nations League A</td><td>Greece – Serbia</td><td>0.487</td><td>0.292</td><td>0.219</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-11-16T19:45:00Z</td><td>UEFA Nations League B</td><td>Switzerland – Scotland</td><td>0.654</td><td>0.214</td><td>0.131</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-11-16T19:45:00Z</td><td>UEFA Nations League B</td><td>North Macedonia – Slovenia</td><td>0.237</td><td>0.325</td><td>0.436</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-11-16T19:30:00Z</td><td>Spagna - Segunda</td><td>Albacete – Celta B</td><td>0.537</td><td>0.209</td><td>0.253</td><td></td><td>in attesa di esito</td><td></td></tr>
+<tr><td>2026-11-17T19:45:00Z</td><td>UEFA Nations League B</td><td>Israel – Austria</td><td>0.250</td><td>0.223</td><td>0.525</td><td>D</td><td>valutata</td><td>0.1695</td></tr>
+<tr><td>2026-11-17T19:45:00Z</td><td>UEFA Nations League B</td><td>Bosnia and Herzegovina – Romania</td><td>0.371</td><td>0.291</td><td>0.337</td><td>H</td><td>valutata</td><td>0.2546</td></tr>
+<tr><td>2026-11-17T19:45:00Z</td><td>UEFA Nations League B</td><td>Ukraine – Georgia</td><td>0.520</td><td>0.260</td><td>0.218</td><td>H</td><td>valutata</td><td>0.1386</td></tr>
+<tr><td>2026-11-17T19:45:00Z</td><td>UEFA Nations League A</td><td>Denmark – Norway</td><td>0.473</td><td>0.247</td><td>0.278</td><td>A</td><td>valutata</td><td>0.3728</td></tr>
+<tr><td>2026-11-17T19:45:00Z</td><td>UEFA Nations League A</td><td>Wales – Portugal</td><td>0.133</td><td>0.234</td><td>0.632</td><td>A</td><td>valutata</td><td>0.0766</td></tr>
+<tr><td>2026-11-17T19:45:00Z</td><td>UEFA Nations League B</td><td>Hungary – Northern Ireland</td><td>0.466</td><td>0.323</td><td>0.210</td><td>D</td><td>valutata</td><td>0.1309</td></tr>
+<tr><td>2026-11-17T19:45:00Z</td><td>UEFA Nations League B</td><td>Poland – Sweden</td><td>0.418</td><td>0.248</td><td>0.332</td><td>D</td><td>valutata</td><td>0.1428</td></tr>
+<tr><td>2026-11-17T19:45:00Z</td><td>UEFA Nations League B</td><td>Republic of Ireland – Kosovo</td><td>0.397</td><td>0.329</td><td>0.273</td><td>H</td><td>valutata</td><td>0.2191</td></tr>
+<tr><td>2026-11-16T19:45:00Z</td><td>UEFA Nations League D</td><td>Gibraltar – Malta</td><td>0.157</td><td>0.295</td><td>0.546</td><td>D</td><td>valutata</td><td>0.1617</td></tr>
+<tr><td>2026-11-16T19:45:00Z</td><td>UEFA Nations League A</td><td>Germany – Netherlands</td><td>0.463</td><td>0.232</td><td>0.303</td><td>H</td><td>valutata</td><td>0.1899</td></tr>
+<tr><td>2026-11-16T19:45:00Z</td><td>UEFA Nations League A</td><td>Greece – Serbia</td><td>0.487</td><td>0.292</td><td>0.219</td><td>H</td><td>valutata</td><td>0.1554</td></tr>
+<tr><td>2026-11-16T19:45:00Z</td><td>UEFA Nations League B</td><td>Switzerland – Scotland</td><td>0.654</td><td>0.214</td><td>0.131</td><td>H</td><td>valutata</td><td>0.0681</td></tr>
+<tr><td>2026-11-16T19:45:00Z</td><td>UEFA Nations League B</td><td>North Macedonia – Slovenia</td><td>0.237</td><td>0.325</td><td>0.436</td><td>A</td><td>valutata</td><td>0.1867</td></tr>
+<tr><td>2026-11-16T19:30:00Z</td><td>Spagna - Segunda</td><td>Albacete – Celta B</td><td>0.537</td><td>0.209</td><td>0.253</td><td>H</td><td>valutata</td><td>0.1389</td></tr>
 <tr><td>2026-11-16T17:00:00Z</td><td>UEFA Nations League C</td><td>Iceland – Luxembourg</td><td>0.660</td><td>0.220</td><td>0.118</td><td></td><td>in attesa di esito</td><td></td></tr>
 <tr><td>2026-11-16T17:00:00Z</td><td>UEFA Nations League C</td><td>Estonia – Bulgaria</td><td>0.353</td><td>0.317</td><td>0.329</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-11-16T17:00:00Z</td><td>UEFA Nations League D</td><td>Lithuania – Liechtenstein</td><td>0.756</td><td>0.205</td><td>0.038</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-11-16T15:00:00Z</td><td>UEFA Nations League C</td><td>Faroe Islands – Moldova</td><td>0.517</td><td>0.287</td><td>0.194</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-11-16T15:00:00Z</td><td>UEFA Nations League C</td><td>Kazakhstan – Slovakia</td><td>0.179</td><td>0.264</td><td>0.555</td><td></td><td>in attesa di esito</td><td></td></tr>
+<tr><td>2026-11-16T17:00:00Z</td><td>UEFA Nations League D</td><td>Lithuania – Liechtenstein</td><td>0.756</td><td>0.205</td><td>0.038</td><td>H</td><td>valutata</td><td>0.0304</td></tr>
+<tr><td>2026-11-16T15:00:00Z</td><td>UEFA Nations League C</td><td>Faroe Islands – Moldova</td><td>0.517</td><td>0.287</td><td>0.194</td><td>H</td><td>valutata</td><td>0.1353</td></tr>
+<tr><td>2026-11-16T15:00:00Z</td><td>UEFA Nations League C</td><td>Kazakhstan – Slovakia</td><td>0.179</td><td>0.264</td><td>0.555</td><td>D</td><td>valutata</td><td>0.1702</td></tr>
 <tr><td>2026-11-15T19:45:00Z</td><td>UEFA Nations League A</td><td>France – Turkey</td><td>0.787</td><td>0.136</td><td>0.076</td><td>H</td><td>valutata</td><td>0.0256</td></tr>
 <tr><td>2026-11-15T19:45:00Z</td><td>UEFA Nations League A</td><td>Belgium – Italy</td><td>0.471</td><td>0.265</td><td>0.262</td><td>H</td><td>valutata</td><td>0.1738</td></tr>
 <tr><td>2026-11-15T19:45:00Z</td><td>UEFA Nations League A</td><td>Croatia – Czech Republic</td><td>0.597</td><td>0.225</td><td>0.177</td><td>H</td><td>valutata</td><td>0.0968</td></tr>
