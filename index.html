@@ -1,27 +1,41 @@
 <!doctype html><html lang='it'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Storico previsioni</title><style>body{font-family:system-ui,Segoe UI,Arial,sans-serif;margin:0;background:#fafafa;color:#1b1b1b}main{max-width:980px;margin:0 auto;padding:16px}h1{font-size:22px}h2{font-size:17px;margin-top:28px}.warn{background:#fff4e5;border-left:4px solid #e08a00;padding:10px 12px}table{border-collapse:collapse;width:100%;font-size:13px;background:#fff}th,td{border:1px solid #ddd;padding:5px 7px;text-align:left}th{background:#f0f0f0}.wrap{overflow-x:auto}code{font-size:12px}@media (prefers-color-scheme:dark){body{background:#151515;color:#e6e6e6}table{background:#1e1e1e}th{background:#2a2a2a}th,td{border-color:#333}.warn{background:#3a2a10}}</style></head><body><main><h1>Storico verificabile delle previsioni</h1>
-<p>Aggiornato: 2026-11-23T20:05:45Z (UTC). Tutte le previsioni registrate prima del calcio d'inizio, comprese quelle sbagliate. Scarica: <a href='storico.csv'>storico completo (CSV)</a> · <a href='integrita.csv'>catena di integrità</a>.</p>
+<p>Aggiornato: 2026-11-26T18:22:37Z (UTC). Tutte le previsioni registrate prima del calcio d'inizio, comprese quelle sbagliate. Scarica: <a href='storico.csv'>storico completo (CSV)</a> · <a href='integrita.csv'>catena di integrità</a>.</p>
 <p class='warn'>Sperimentale: nessun vantaggio sul mercato è dimostrato. Non è un invito a scommettere. Gioco vietato ai minori di 18 anni.</p>
-<h2>Test pre-registrato: il modello batte il mercato?</h2><p>Partite con esito 1227/1000. <b>Decisione:</b> NON dimostrato che il modello sia migliore del mercato.</p>
+<h2>Test pre-registrato: il modello batte il mercato?</h2><p>Partite con esito 1246/1000. <b>Decisione:</b> NON dimostrato che il modello sia migliore del mercato.</p>
 <h2>Riepilogo</h2><div class='wrap'><table><tr><th>Prodotto</th><th>Valutate</th><th>In attesa</th><th>RPS modello</th><th>Confronto con</th><th>Differenza modello − benchmark</th><th>Lettura</th></tr>
-<tr><td>Probabilità 22 divisioni (Dixon-Coles congelato, solo registro)</td><td>1227</td><td>10</td><td>0.209 [0.203; 0.216]</td><td>mercato pre-partita (senza margine)</td><td>0.010 [0.006; 0.013]</td><td>modello PEGGIORE del benchmark (IC 95% interamente sopra 0)</td></tr>
-<tr><td>Probabilità Serie A / Premier League (Dixon-Coles congelato, demo)</td><td>128</td><td>2</td><td>0.199 [0.182; 0.220]</td><td>mercato pre-partita (senza margine)</td><td>0.008 [-0.002; 0.019]</td><td>nessuna differenza dimostrata (IC 95% comprende 0)</td></tr>
+<tr><td>Probabilità 22 divisioni (Dixon-Coles congelato, solo registro)</td><td>1246</td><td>3</td><td>0.209 [0.203; 0.216]</td><td>mercato pre-partita (senza margine)</td><td>0.010 [0.006; 0.013]</td><td>modello PEGGIORE del benchmark (IC 95% interamente sopra 0)</td></tr>
+<tr><td>Probabilità Serie A / Premier League (Dixon-Coles congelato, demo)</td><td>130</td><td>0</td><td>0.201 [0.184; 0.221]</td><td>mercato pre-partita (senza margine)</td><td>0.008 [-0.002; 0.019]</td><td>nessuna differenza dimostrata (IC 95% comprende 0)</td></tr>
 <tr><td>Probabilità nazionali (configurazione NAT-2, demo)</td><td>138</td><td>0</td><td>0.172 [0.153; 0.191]</td><td>distribuzione uniforme (nessuna quota disponibile)</td><td>-0.063 [-0.086; -0.038]</td><td>modello MIGLIORE del benchmark (IC 95% interamente sotto 0)</td></tr>
 </table></div><p>RPS: più basso = meglio. Differenza negativa = modello migliore del benchmark.</p>
 <h2>Integrità dei registri</h2><div class='wrap'><table><tr><th>Registro</th><th>Righe</th><th>Testa SHA-256</th><th>Controllo</th></tr>
 <tr><td>demo_serie_a_pl</td><td>130</td><td><code>5aa0492fc17e02bd57860c812fe47d9241863e44e5a2b3dbe74decb792abb092</code></td><td>OK</td></tr>
 <tr><td>nazionali</td><td>140</td><td><code>e482fdcc0d3ccdb871eb4fc7a5531f33ab8b00ae4c50d3fcd565ecdcce2c7e2b</code></td><td>OK</td></tr>
-<tr><td>c4free_v2_pubblicati</td><td>29</td><td><code>fc8da835cf113037dd5e91aa5f44bb3dca6287c3dc14aa636e2668353d91a99c</code></td><td>OK</td></tr>
-<tr><td>modello_multilega</td><td>1253</td><td><code>26b261560c7f123789fa115788a86b8d767eb4326cbb00eb238c39eecfcc5e9d</code></td><td>OK</td></tr>
+<tr><td>c4free_v2_pubblicati</td><td>32</td><td><code>40f5e4a3af510ed240f572b57ead50f8bc0582cd7df1be1c82c96bf5351af9d2</code></td><td>OK</td></tr>
+<tr><td>modello_multilega</td><td>1265</td><td><code>cac7df396aad82ec7d50287057b20172d32f9dc62dab3866b27102bfec639b47</code></td><td>OK</td></tr>
 </table></div>
 <h2>Ultime 300 previsioni</h2><div class='wrap'><table><tr><th>Calcio d'inizio (UTC)</th><th>Competizione</th><th>Partita</th><th>1</th><th>X</th><th>2</th><th>Esito</th><th>Stato</th><th>RPS</th></tr>
-<tr><td>2026-11-23T20:00:00Z</td><td>Inghilterra - Premier League</td><td>Brentford – Everton</td><td>0.455</td><td>0.282</td><td>0.262</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-11-23T20:00:00Z</td><td>Spagna - La Liga</td><td>Levante – Elche</td><td>0.463</td><td>0.248</td><td>0.288</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-11-23T19:45:00Z</td><td>Francia - Ligue 2</td><td>Nantes – Grenoble</td><td>0.396</td><td>0.274</td><td>0.329</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-11-23T19:45:00Z</td><td>Francia - Ligue 2</td><td>Sochaux – Dunkerque</td><td>0.232</td><td>0.294</td><td>0.473</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-11-23T19:45:00Z</td><td>Italia - Serie A</td><td>Monza – Fiorentina</td><td>0.248</td><td>0.222</td><td>0.528</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-11-23T19:30:00Z</td><td>Spagna - Segunda</td><td>Ceuta – Almeria</td><td>0.199</td><td>0.201</td><td>0.598</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-11-23T17:00:00Z</td><td>Turchia - Süper Lig</td><td>Buyuksehyr – Corum</td><td>0.574</td><td>0.202</td><td>0.222</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-11-23T15:00:00Z</td><td>Grecia - Super League</td><td>Asteras Tripolis – Aris</td><td>0.273</td><td>0.332</td><td>0.393</td><td></td><td>in attesa di esito</td><td></td></tr>
+<tr><td>2026-11-26T20:00:00Z</td><td>Inghilterra - League One</td><td>Doncaster – Huddersfield</td><td>0.270</td><td>0.248</td><td>0.481</td><td></td><td>in attesa di esito</td><td></td></tr>
+<tr><td>2026-11-25T20:00:00Z</td><td>Inghilterra - Championship</td><td>Stoke – Millwall</td><td>0.391</td><td>0.288</td><td>0.319</td><td>H</td><td>valutata</td><td>0.2359</td></tr>
+<tr><td>2026-11-25T19:45:00Z</td><td>Inghilterra - Championship</td><td>Bolton – West Brom</td><td>0.304</td><td>0.260</td><td>0.434</td><td>A</td><td>valutata</td><td>0.2061</td></tr>
+<tr><td>2026-11-25T19:45:00Z</td><td>Inghilterra - Championship</td><td>Burnley – Birmingham</td><td>0.421</td><td>0.266</td><td>0.312</td><td>A</td><td>valutata</td><td>0.3249</td></tr>
+<tr><td>2026-11-25T19:45:00Z</td><td>Inghilterra - Championship</td><td>Watford – Blackburn</td><td>0.361</td><td>0.294</td><td>0.344</td><td>A</td><td>valutata</td><td>0.2805</td></tr>
+<tr><td>2026-11-25T19:45:00Z</td><td>Inghilterra - National League</td><td>Harrogate – Kidderminster</td><td>0.555</td><td>0.242</td><td>0.202</td><td>H</td><td>valutata</td><td>0.1194</td></tr>
+<tr><td>2026-11-25T19:45:00Z</td><td>Inghilterra - National League</td><td>Hartlepool – Solihull</td><td>0.439</td><td>0.246</td><td>0.314</td><td>H</td><td>valutata</td><td>0.2067</td></tr>
+<tr><td>2026-11-25T19:00:00Z</td><td>Inghilterra - National League</td><td>Boreham Wood – Aldershot</td><td>0.731</td><td>0.147</td><td>0.120</td><td>H</td><td>valutata</td><td>0.0433</td></tr>
+<tr><td>2026-11-25T19:00:00Z</td><td>Italia - Serie B</td><td>Mantova – Arezzo</td><td>0.612</td><td>0.234</td><td>0.153</td><td>H</td><td>valutata</td><td>0.0869</td></tr>
+<tr><td>2026-11-25T19:00:00Z</td><td>Italia - Serie B</td><td>Padova – Sampdoria</td><td>0.422</td><td>0.324</td><td>0.252</td><td>A</td><td>valutata</td><td>0.3684</td></tr>
+<tr><td>2026-11-25T19:00:00Z</td><td>Italia - Serie B</td><td>Pisa – Modena</td><td>0.443</td><td>0.276</td><td>0.279</td><td>D</td><td>valutata</td><td>0.1374</td></tr>
+<tr><td>2026-11-25T18:00:00Z</td><td>Italia - Serie B</td><td>Cremonese – Avellino</td><td>0.484</td><td>0.286</td><td>0.228</td><td>A</td><td>valutata</td><td>0.4150</td></tr>
+<tr><td>2026-11-23T20:00:00Z</td><td>Inghilterra - Premier League</td><td>Brentford – Everton</td><td>0.455</td><td>0.282</td><td>0.262</td><td>H</td><td>valutata</td><td>0.1825</td></tr>
+<tr><td>2026-11-23T20:00:00Z</td><td>Inghilterra - Premier League</td><td>Brentford – Everton</td><td>0.455</td><td>0.282</td><td>0.262</td><td>H</td><td>valutata</td><td>0.1825</td></tr>
+<tr><td>2026-11-23T20:00:00Z</td><td>Spagna - La Liga</td><td>Levante – Elche</td><td>0.463</td><td>0.248</td><td>0.288</td><td>D</td><td>valutata</td><td>0.1488</td></tr>
+<tr><td>2026-11-23T19:45:00Z</td><td>Italia - Serie A</td><td>Monza – Fiorentina</td><td>0.248</td><td>0.222</td><td>0.528</td><td>H</td><td>valutata</td><td>0.4217</td></tr>
+<tr><td>2026-11-23T19:45:00Z</td><td>Francia - Ligue 2</td><td>Nantes – Grenoble</td><td>0.396</td><td>0.274</td><td>0.329</td><td>H</td><td>valutata</td><td>0.2362</td></tr>
+<tr><td>2026-11-23T19:45:00Z</td><td>Francia - Ligue 2</td><td>Sochaux – Dunkerque</td><td>0.232</td><td>0.294</td><td>0.473</td><td>A</td><td>valutata</td><td>0.1657</td></tr>
+<tr><td>2026-11-23T19:45:00Z</td><td>Italia - Serie A</td><td>Monza – Fiorentina</td><td>0.248</td><td>0.222</td><td>0.528</td><td>H</td><td>valutata</td><td>0.4217</td></tr>
+<tr><td>2026-11-23T19:30:00Z</td><td>Spagna - Segunda</td><td>Ceuta – Almeria</td><td>0.199</td><td>0.201</td><td>0.598</td><td>A</td><td>valutata</td><td>0.1004</td></tr>
+<tr><td>2026-11-23T17:00:00Z</td><td>Turchia - Süper Lig</td><td>Buyuksehyr – Corum</td><td>0.574</td><td>0.202</td><td>0.222</td><td>H</td><td>valutata</td><td>0.1151</td></tr>
+<tr><td>2026-11-23T15:00:00Z</td><td>Grecia - Super League</td><td>Asteras Tripolis – Aris</td><td>0.273</td><td>0.332</td><td>0.393</td><td>A</td><td>valutata</td><td>0.2211</td></tr>
 <tr><td>2026-11-22T20:00:00Z</td><td>Spagna - La Liga</td><td>Getafe – Ath Madrid</td><td>0.209</td><td>0.310</td><td>0.480</td><td>A</td><td>valutata</td><td>0.1566</td></tr>
 <tr><td>2026-11-22T20:00:00Z</td><td>Spagna - Segunda</td><td>Burgos – Albacete</td><td>0.497</td><td>0.274</td><td>0.227</td><td>H</td><td>valutata</td><td>0.1522</td></tr>
 <tr><td>2026-11-22T19:45:00Z</td><td>Italia - Serie A</td><td>Atalanta – Inter</td><td>0.242</td><td>0.221</td><td>0.535</td><td>D</td><td>valutata</td><td>0.1729</td></tr>
@@ -300,18 +314,4 @@
 <tr><td>2026-11-13T19:45:00Z</td><td>UEFA Nations League B</td><td>Scotland – North Macedonia</td><td>0.616</td><td>0.240</td><td>0.143</td><td>H</td><td>valutata</td><td>0.0840</td></tr>
 <tr><td>2026-11-13T19:45:00Z</td><td>UEFA Nations League B</td><td>Slovenia – Switzerland</td><td>0.225</td><td>0.301</td><td>0.473</td><td>D</td><td>valutata</td><td>0.1373</td></tr>
 <tr><td>2026-11-13T17:00:00Z</td><td>UEFA Nations League C</td><td>Moldova – Kazakhstan</td><td>0.274</td><td>0.285</td><td>0.439</td><td>H</td><td>valutata</td><td>0.3598</td></tr>
-<tr><td>2026-11-12T19:45:00Z</td><td>UEFA Nations League A</td><td>Czech Republic – Spain</td><td>0.078</td><td>0.168</td><td>0.752</td><td>A</td><td>valutata</td><td>0.0336</td></tr>
-<tr><td>2026-11-12T19:45:00Z</td><td>UEFA Nations League C</td><td>Albania – Finland</td><td>0.395</td><td>0.340</td><td>0.263</td><td>H</td><td>valutata</td><td>0.2172</td></tr>
-<tr><td>2026-11-12T19:45:00Z</td><td>UEFA Nations League C</td><td>Montenegro – Latvia</td><td>0.565</td><td>0.273</td><td>0.161</td><td>H</td><td>valutata</td><td>0.1074</td></tr>
-<tr><td>2026-11-12T19:45:00Z</td><td>UEFA Nations League C</td><td>San Marino – Belarus</td><td>0.023</td><td>0.102</td><td>0.874</td><td>A</td><td>valutata</td><td>0.0081</td></tr>
-<tr><td>2026-11-12T19:45:00Z</td><td>UEFA Nations League A</td><td>Italy – France</td><td>0.307</td><td>0.276</td><td>0.416</td><td>H</td><td>valutata</td><td>0.3267</td></tr>
-<tr><td>2026-11-12T19:45:00Z</td><td>UEFA Nations League A</td><td>England – Croatia</td><td>0.681</td><td>0.192</td><td>0.126</td><td>H</td><td>valutata</td><td>0.0588</td></tr>
-<tr><td>2026-11-12T17:00:00Z</td><td>UEFA Nations League A</td><td>Turkey – Belgium</td><td>0.232</td><td>0.228</td><td>0.538</td><td>A</td><td>valutata</td><td>0.1334</td></tr>
-<tr><td>2026-11-12T17:00:00Z</td><td>UEFA Nations League C</td><td>Armenia – Cyprus</td><td>0.471</td><td>0.259</td><td>0.269</td><td>D</td><td>valutata</td><td>0.1473</td></tr>
-<tr><td>2026-11-09T19:30:00Z</td><td>Spagna - Segunda</td><td>Sabadell – Sociedad B</td><td>0.520</td><td>0.279</td><td>0.200</td><td>D</td><td>valutata</td><td>0.1553</td></tr>
-<tr><td>2026-11-08T20:30:00Z</td><td>Portogallo - Primeira Liga</td><td>Estrela – Benfica</td><td>0.082</td><td>0.133</td><td>0.783</td><td>A</td><td>valutata</td><td>0.0267</td></tr>
-<tr><td>2026-11-08T20:30:00Z</td><td>Portogallo - Primeira Liga</td><td>Rio Ave – Sp Braga</td><td>0.180</td><td>0.205</td><td>0.614</td><td>A</td><td>valutata</td><td>0.0907</td></tr>
-<tr><td>2026-11-08T20:00:00Z</td><td>Spagna - La Liga</td><td>Ath Madrid – Barcelona</td><td>0.336</td><td>0.232</td><td>0.430</td><td>A</td><td>valutata</td><td>0.2187</td></tr>
-<tr><td>2026-11-08T19:45:00Z</td><td>Italia - Serie A</td><td>Fiorentina – Juventus</td><td>0.256</td><td>0.262</td><td>0.481</td><td>D</td><td>valutata</td><td>0.1485</td></tr>
-<tr><td>2026-11-08T19:45:00Z</td><td>Francia - Ligue 1</td><td>Lens – Marseille</td><td>0.462</td><td>0.238</td><td>0.298</td><td>A</td><td>valutata</td><td>0.3528</td></tr>
 </table></div></main></body></html>
