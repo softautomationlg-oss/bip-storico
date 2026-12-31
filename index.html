@@ -1,86 +1,119 @@
 <!doctype html><html lang='it'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Storico previsioni</title><style>body{font-family:system-ui,Segoe UI,Arial,sans-serif;margin:0;background:#fafafa;color:#1b1b1b}main{max-width:980px;margin:0 auto;padding:16px}h1{font-size:22px}h2{font-size:17px;margin-top:28px}.warn{background:#fff4e5;border-left:4px solid #e08a00;padding:10px 12px}table{border-collapse:collapse;width:100%;font-size:13px;background:#fff}th,td{border:1px solid #ddd;padding:5px 7px;text-align:left}th{background:#f0f0f0}.wrap{overflow-x:auto}code{font-size:12px}@media (prefers-color-scheme:dark){body{background:#151515;color:#e6e6e6}table{background:#1e1e1e}th{background:#2a2a2a}th,td{border-color:#333}.warn{background:#3a2a10}}</style></head><body><main><h1>Storico verificabile delle previsioni</h1>
-<p>Aggiornato: 2026-12-28T18:54:58Z (UTC). Tutte le previsioni registrate prima del calcio d'inizio, comprese quelle sbagliate. Scarica: <a href='storico.csv'>storico completo (CSV)</a> · <a href='integrita.csv'>catena di integrità</a>.</p>
+<p>Aggiornato: 2026-12-31T16:19:19Z (UTC). Tutte le previsioni registrate prima del calcio d'inizio, comprese quelle sbagliate. Scarica: <a href='storico.csv'>storico completo (CSV)</a> · <a href='integrita.csv'>catena di integrità</a>.</p>
 <p class='warn'>Sperimentale: nessun vantaggio sul mercato è dimostrato. Non è un invito a scommettere. Gioco vietato ai minori di 18 anni.</p>
-<h2>Test pre-registrato: il modello batte il mercato?</h2><p>Partite con esito 1932/1000. <b>Decisione:</b> NON dimostrato che il modello sia migliore del mercato.</p>
+<h2>Test pre-registrato: il modello batte il mercato?</h2><p>Partite con esito 2030/1000. <b>Decisione:</b> NON dimostrato che il modello sia migliore del mercato.</p>
 <h2>Riepilogo</h2><div class='wrap'><table><tr><th>Prodotto</th><th>Valutate</th><th>In attesa</th><th>RPS modello</th><th>Confronto con</th><th>Differenza modello − benchmark</th><th>Lettura</th></tr>
-<tr><td>Probabilità 22 divisioni (Dixon-Coles congelato, solo registro)</td><td>1932</td><td>85</td><td>0.208 [0.202; 0.214]</td><td>mercato pre-partita (senza margine)</td><td>0.009 [0.006; 0.011]</td><td>modello PEGGIORE del benchmark (IC 95% interamente sopra 0)</td></tr>
-<tr><td>Probabilità Serie A / Premier League (Dixon-Coles congelato, demo)</td><td>215</td><td>10</td><td>0.201 [0.186; 0.217]</td><td>mercato pre-partita (senza margine)</td><td>0.001 [-0.008; 0.011]</td><td>nessuna differenza dimostrata (IC 95% comprende 0)</td></tr>
+<tr><td>Probabilità 22 divisioni (Dixon-Coles congelato, solo registro)</td><td>2030</td><td>1</td><td>0.208 [0.202; 0.213]</td><td>mercato pre-partita (senza margine)</td><td>0.008 [0.006; 0.011]</td><td>modello PEGGIORE del benchmark (IC 95% interamente sopra 0)</td></tr>
+<tr><td>Probabilità Serie A / Premier League (Dixon-Coles congelato, demo)</td><td>235</td><td>0</td><td>0.201 [0.186; 0.216]</td><td>mercato pre-partita (senza margine)</td><td>0.002 [-0.006; 0.011]</td><td>nessuna differenza dimostrata (IC 95% comprende 0)</td></tr>
 <tr><td>Probabilità nazionali (configurazione NAT-2, demo)</td><td>140</td><td>0</td><td>0.172 [0.154; 0.191]</td><td>distribuzione uniforme (nessuna quota disponibile)</td><td>-0.063 [-0.086; -0.038]</td><td>modello MIGLIORE del benchmark (IC 95% interamente sotto 0)</td></tr>
 </table></div><p>RPS: più basso = meglio. Differenza negativa = modello migliore del benchmark.</p>
 <h2>Integrità dei registri</h2><div class='wrap'><table><tr><th>Registro</th><th>Righe</th><th>Testa SHA-256</th><th>Controllo</th></tr>
-<tr><td>demo_serie_a_pl</td><td>225</td><td><code>f92eebf00468a72f36e198599ea8ae609da841a06ffeb515bd71e4e6e818165b</code></td><td>OK</td></tr>
+<tr><td>demo_serie_a_pl</td><td>235</td><td><code>ccaec067cf77c7264eaaa9fc17504e12f464fbe764614d7c7f15d4788dcee777</code></td><td>OK</td></tr>
 <tr><td>nazionali</td><td>140</td><td><code>e482fdcc0d3ccdb871eb4fc7a5531f33ab8b00ae4c50d3fcd565ecdcce2c7e2b</code></td><td>OK</td></tr>
 <tr><td>c4free_v2_pubblicati</td><td>45</td><td><code>7e1fd728a34e415d355203e4c504595e035de5c208245052caa1a917c77dfada</code></td><td>OK</td></tr>
-<tr><td>modello_multilega</td><td>2037</td><td><code>953343f826d4c98ce656fb0d966bd1380be80c4784a3b000af22dd165da631a2</code></td><td>OK</td></tr>
+<tr><td>modello_multilega</td><td>2051</td><td><code>daf5499a6806c5e9174250ca5d99516d78efdb8b29240a18bdd841ad7f792306</code></td><td>OK</td></tr>
 </table></div>
 <h2>Ultime 300 previsioni</h2><div class='wrap'><table><tr><th>Calcio d'inizio (UTC)</th><th>Competizione</th><th>Partita</th><th>1</th><th>X</th><th>2</th><th>Esito</th><th>Stato</th><th>RPS</th></tr>
-<tr><td>2026-12-28T20:45:00Z</td><td>Portogallo - Primeira Liga</td><td>Porto – Nacional</td><td>0.778</td><td>0.149</td><td>0.072</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-28T18:45:00Z</td><td>Portogallo - Primeira Liga</td><td>Gil Vicente – Arouca</td><td>0.435</td><td>0.275</td><td>0.289</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-28T18:00:00Z</td><td>Portogallo - Primeira Liga</td><td>Maritimo – Sp Braga</td><td>0.145</td><td>0.179</td><td>0.674</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-27T19:00:00Z</td><td>Inghilterra - Premier League</td><td>Crystal Palace – Arsenal</td><td>0.131</td><td>0.226</td><td>0.641</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-27T18:30:00Z</td><td>Italia - Serie B</td><td>Sampdoria – Verona</td><td>0.356</td><td>0.293</td><td>0.349</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-27T18:15:00Z</td><td>Belgio - Pro League</td><td>Mechelen – Waregem</td><td>0.399</td><td>0.234</td><td>0.365</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-27T17:30:00Z</td><td>Belgio - Pro League</td><td>Gent – Antwerp</td><td>0.485</td><td>0.256</td><td>0.257</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-27T16:30:00Z</td><td>Inghilterra - Premier League</td><td>Man United – Nott&#x27;m Forest</td><td>0.408</td><td>0.273</td><td>0.317</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-27T16:15:00Z</td><td>Italia - Serie B</td><td>Cesena – Pisa</td><td>0.356</td><td>0.276</td><td>0.366</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-27T15:30:00Z</td><td>Portogallo - Primeira Liga</td><td>Santa Clara – Estrela</td><td>0.526</td><td>0.261</td><td>0.212</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-27T15:00:00Z</td><td>Belgio - Pro League</td><td>Genk – Lommel SK</td><td>0.528</td><td>0.242</td><td>0.228</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-27T14:00:00Z</td><td>Inghilterra - Premier League</td><td>Coventry – Chelsea</td><td>0.189</td><td>0.210</td><td>0.599</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-27T14:00:00Z</td><td>Italia - Serie B</td><td>Arezzo – Vicenza</td><td>0.446</td><td>0.277</td><td>0.275</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-27T14:00:00Z</td><td>Italia - Serie B</td><td>Catanzaro – Empoli</td><td>0.598</td><td>0.216</td><td>0.184</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-27T14:00:00Z</td><td>Italia - Serie B</td><td>Cremonese – Ascoli</td><td>0.457</td><td>0.273</td><td>0.268</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-27T14:00:00Z</td><td>Italia - Serie B</td><td>Mantova – Padova</td><td>0.515</td><td>0.270</td><td>0.213</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-27T14:00:00Z</td><td>Italia - Serie B</td><td>Sudtirol – Carrarese</td><td>0.396</td><td>0.317</td><td>0.286</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-27T14:00:00Z</td><td>Italia - Serie B</td><td>Virtus Entella – Benevento</td><td>0.234</td><td>0.279</td><td>0.485</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-27T12:30:00Z</td><td>Belgio - Pro League</td><td>Anderlecht – St Truiden</td><td>0.502</td><td>0.233</td><td>0.263</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-27T12:00:00Z</td><td>Scozia - Premiership</td><td>Hearts – Hibernian</td><td>0.594</td><td>0.205</td><td>0.199</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-27T11:30:00Z</td><td>Italia - Serie B</td><td>Modena – Palermo</td><td>0.391</td><td>0.288</td><td>0.320</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T20:00:00Z</td><td>Inghilterra - Premier League</td><td>Newcastle – Man City</td><td>0.272</td><td>0.255</td><td>0.472</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T19:45:00Z</td><td>Belgio - Pro League</td><td>RAAL La Louviere – Beveren</td><td>0.404</td><td>0.258</td><td>0.336</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T19:45:00Z</td><td>Belgio - Pro League</td><td>Standard – St. Gilloise</td><td>0.150</td><td>0.252</td><td>0.597</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T17:45:00Z</td><td>Scozia - Premiership</td><td>Kilmarnock – Rangers</td><td>0.157</td><td>0.179</td><td>0.663</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T17:30:00Z</td><td>Inghilterra - Premier League</td><td>Hull – Liverpool</td><td>0.385</td><td>0.303</td><td>0.311</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T17:15:00Z</td><td>Belgio - Pro League</td><td>Oud-Heverlee Leuven – Westerlo</td><td>0.392</td><td>0.255</td><td>0.352</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T16:15:00Z</td><td>Italia - Serie B</td><td>Avellino – Juve Stabia</td><td>0.456</td><td>0.289</td><td>0.254</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Belgio - Pro League</td><td>Kortrijk – Cercle Brugge</td><td>0.262</td><td>0.249</td><td>0.488</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - Premier League</td><td>Everton – Sunderland</td><td>0.416</td><td>0.325</td><td>0.257</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - Premier League</td><td>Fulham – Brighton</td><td>0.263</td><td>0.297</td><td>0.438</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - Premier League</td><td>Ipswich – Brentford</td><td>0.150</td><td>0.204</td><td>0.644</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - Premier League</td><td>Tottenham – Bournemouth</td><td>0.352</td><td>0.285</td><td>0.362</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - Championship</td><td>Blackburn – Birmingham</td><td>0.342</td><td>0.288</td><td>0.369</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - Championship</td><td>Cardiff – Millwall</td><td>0.388</td><td>0.245</td><td>0.365</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - Championship</td><td>Charlton – Southampton</td><td>0.238</td><td>0.255</td><td>0.505</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - Championship</td><td>Lincoln – West Brom</td><td>0.245</td><td>0.279</td><td>0.474</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - Championship</td><td>Portsmouth – Watford</td><td>0.474</td><td>0.278</td><td>0.246</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - Championship</td><td>Preston – Derby</td><td>0.392</td><td>0.282</td><td>0.325</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - Championship</td><td>QPR – Bristol City</td><td>0.499</td><td>0.255</td><td>0.244</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - Championship</td><td>Stoke – Wrexham</td><td>0.388</td><td>0.284</td><td>0.327</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - Championship</td><td>West Ham – Norwich</td><td>0.558</td><td>0.207</td><td>0.233</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - Championship</td><td>Wolves – Swansea</td><td>0.566</td><td>0.237</td><td>0.195</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League One</td><td>Bradford – Stockport</td><td>0.333</td><td>0.304</td><td>0.361</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League One</td><td>Burton – Sheffield Weds</td><td>0.299</td><td>0.262</td><td>0.437</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League One</td><td>Doncaster – Wigan</td><td>0.382</td><td>0.299</td><td>0.318</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League One</td><td>Huddersfield – Blackpool</td><td>0.565</td><td>0.230</td><td>0.204</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League One</td><td>Leicester – AFC Wimbledon</td><td>0.609</td><td>0.226</td><td>0.163</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League One</td><td>Luton – Bromley</td><td>0.775</td><td>0.139</td><td>0.085</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League One</td><td>Mansfield – Barnsley</td><td>0.520</td><td>0.234</td><td>0.244</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League One</td><td>Milton Keynes Dons – Leyton Orient</td><td>0.486</td><td>0.233</td><td>0.279</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League One</td><td>Notts County – Cambridge</td><td>0.538</td><td>0.274</td><td>0.186</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League One</td><td>Oxford – Plymouth</td><td>0.595</td><td>0.212</td><td>0.191</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League One</td><td>Peterboro – Wycombe</td><td>0.327</td><td>0.241</td><td>0.430</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League One</td><td>Stevenage – Reading</td><td>0.348</td><td>0.302</td><td>0.348</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League Two</td><td>Barnet – Colchester</td><td>0.529</td><td>0.253</td><td>0.216</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League Two</td><td>Bristol Rvs – Walsall</td><td>0.313</td><td>0.271</td><td>0.415</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League Two</td><td>Cheltenham – Port Vale</td><td>0.302</td><td>0.242</td><td>0.455</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League Two</td><td>Chesterfield – Northampton</td><td>0.557</td><td>0.272</td><td>0.170</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League Two</td><td>Crawley Town – Gillingham</td><td>0.371</td><td>0.282</td><td>0.345</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League Two</td><td>Exeter – Newport County</td><td>0.475</td><td>0.318</td><td>0.206</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League Two</td><td>Fleetwood Town – Crewe</td><td>0.427</td><td>0.277</td><td>0.295</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League Two</td><td>Oldham – York</td><td>0.389</td><td>0.258</td><td>0.352</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League Two</td><td>Rotherham – Rochdale</td><td>0.469</td><td>0.223</td><td>0.307</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League Two</td><td>Salford – Grimsby</td><td>0.424</td><td>0.261</td><td>0.313</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League Two</td><td>Shrewsbury – Swindon</td><td>0.325</td><td>0.260</td><td>0.414</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League Two</td><td>Tranmere – Accrington</td><td>0.398</td><td>0.265</td><td>0.335</td><td></td><td>in attesa di esito</td><td></td></tr>
+<tr><td>2026-12-30T20:15:00Z</td><td>Inghilterra - Premier League</td><td>Aston Villa – Liverpool</td><td>0.367</td><td>0.264</td><td>0.367</td><td>A</td><td>valutata</td><td>0.2672</td></tr>
+<tr><td>2026-12-30T20:15:00Z</td><td>Inghilterra - Premier League</td><td>Ipswich – Chelsea</td><td>0.166</td><td>0.208</td><td>0.625</td><td>A</td><td>valutata</td><td>0.0837</td></tr>
+<tr><td>2026-12-30T20:15:00Z</td><td>Inghilterra - Premier League</td><td>Aston Villa – Liverpool</td><td>0.361</td><td>0.262</td><td>0.376</td><td>A</td><td>valutata</td><td>0.2599</td></tr>
+<tr><td>2026-12-30T20:15:00Z</td><td>Inghilterra - Premier League</td><td>Ipswich – Chelsea</td><td>0.167</td><td>0.202</td><td>0.629</td><td>A</td><td>valutata</td><td>0.0825</td></tr>
+<tr><td>2026-12-30T20:15:00Z</td><td>Portogallo - Primeira Liga</td><td>Estoril – Alverca</td><td>0.389</td><td>0.245</td><td>0.365</td><td>D</td><td>valutata</td><td>0.1425</td></tr>
+<tr><td>2026-12-30T19:45:00Z</td><td>Scozia - Premiership</td><td>Aberdeen – Motherwell</td><td>0.317</td><td>0.271</td><td>0.411</td><td>D</td><td>valutata</td><td>0.1350</td></tr>
+<tr><td>2026-12-30T19:45:00Z</td><td>Scozia - Premiership</td><td>Dundee United – Celtic</td><td>0.147</td><td>0.181</td><td>0.670</td><td>A</td><td>valutata</td><td>0.0649</td></tr>
+<tr><td>2026-12-30T19:45:00Z</td><td>Scozia - Premiership</td><td>Hibernian – St Mirren</td><td>0.568</td><td>0.231</td><td>0.199</td><td>H</td><td>valutata</td><td>0.1129</td></tr>
+<tr><td>2026-12-30T19:45:00Z</td><td>Scozia - Premiership</td><td>Kilmarnock – Falkirk</td><td>0.326</td><td>0.242</td><td>0.430</td><td>H</td><td>valutata</td><td>0.3197</td></tr>
+<tr><td>2026-12-30T19:45:00Z</td><td>Scozia - Premiership</td><td>Rangers – Dundee</td><td>0.781</td><td>0.132</td><td>0.086</td><td>H</td><td>valutata</td><td>0.0277</td></tr>
+<tr><td>2026-12-30T19:45:00Z</td><td>Scozia - Premiership</td><td>St Johnstone – Hearts</td><td>0.192</td><td>0.187</td><td>0.619</td><td>D</td><td>valutata</td><td>0.2104</td></tr>
+<tr><td>2026-12-30T19:30:00Z</td><td>Inghilterra - Premier League</td><td>Coventry – Brentford</td><td>0.163</td><td>0.213</td><td>0.623</td><td>A</td><td>valutata</td><td>0.0842</td></tr>
+<tr><td>2026-12-30T19:30:00Z</td><td>Inghilterra - Premier League</td><td>Crystal Palace – Bournemouth</td><td>0.324</td><td>0.273</td><td>0.401</td><td>A</td><td>valutata</td><td>0.2317</td></tr>
+<tr><td>2026-12-30T19:30:00Z</td><td>Inghilterra - Premier League</td><td>Fulham – Arsenal</td><td>0.143</td><td>0.264</td><td>0.591</td><td>A</td><td>valutata</td><td>0.0935</td></tr>
+<tr><td>2026-12-30T19:30:00Z</td><td>Inghilterra - Premier League</td><td>Man United – Sunderland</td><td>0.465</td><td>0.280</td><td>0.253</td><td>H</td><td>valutata</td><td>0.1749</td></tr>
+<tr><td>2026-12-30T19:30:00Z</td><td>Inghilterra - Premier League</td><td>Newcastle – Nott&#x27;m Forest</td><td>0.466</td><td>0.275</td><td>0.258</td><td>D</td><td>valutata</td><td>0.1420</td></tr>
+<tr><td>2026-12-30T19:30:00Z</td><td>Inghilterra - Premier League</td><td>Coventry – Brentford</td><td>0.168</td><td>0.212</td><td>0.619</td><td>A</td><td>valutata</td><td>0.0866</td></tr>
+<tr><td>2026-12-30T19:30:00Z</td><td>Inghilterra - Premier League</td><td>Crystal Palace – Bournemouth</td><td>0.316</td><td>0.268</td><td>0.415</td><td>A</td><td>valutata</td><td>0.2209</td></tr>
+<tr><td>2026-12-30T19:30:00Z</td><td>Inghilterra - Premier League</td><td>Fulham – Arsenal</td><td>0.151</td><td>0.270</td><td>0.578</td><td>A</td><td>valutata</td><td>0.1001</td></tr>
+<tr><td>2026-12-30T19:30:00Z</td><td>Inghilterra - Premier League</td><td>Man United – Sunderland</td><td>0.476</td><td>0.277</td><td>0.246</td><td>H</td><td>valutata</td><td>0.1673</td></tr>
+<tr><td>2026-12-30T19:30:00Z</td><td>Inghilterra - Premier League</td><td>Newcastle – Nott&#x27;m Forest</td><td>0.460</td><td>0.274</td><td>0.264</td><td>D</td><td>valutata</td><td>0.1412</td></tr>
+<tr><td>2026-12-29T20:15:00Z</td><td>Inghilterra - Premier League</td><td>Everton – Man City</td><td>0.193</td><td>0.267</td><td>0.538</td><td>D</td><td>valutata</td><td>0.1638</td></tr>
+<tr><td>2026-12-29T19:30:00Z</td><td>Inghilterra - Premier League</td><td>Hull – Leeds</td><td>0.425</td><td>0.330</td><td>0.244</td><td>A</td><td>valutata</td><td>0.3757</td></tr>
+<tr><td>2026-12-29T19:30:00Z</td><td>Inghilterra - Premier League</td><td>Tottenham – Brighton</td><td>0.266</td><td>0.288</td><td>0.445</td><td>D</td><td>valutata</td><td>0.1347</td></tr>
+<tr><td>2026-12-28T20:45:00Z</td><td>Portogallo - Primeira Liga</td><td>Porto – Nacional</td><td>0.778</td><td>0.149</td><td>0.072</td><td>H</td><td>valutata</td><td>0.0272</td></tr>
+<tr><td>2026-12-28T18:45:00Z</td><td>Portogallo - Primeira Liga</td><td>Gil Vicente – Arouca</td><td>0.435</td><td>0.275</td><td>0.289</td><td>D</td><td>valutata</td><td>0.1365</td></tr>
+<tr><td>2026-12-28T18:00:00Z</td><td>Portogallo - Primeira Liga</td><td>Maritimo – Sp Braga</td><td>0.145</td><td>0.179</td><td>0.674</td><td>A</td><td>valutata</td><td>0.0635</td></tr>
+<tr><td>2026-12-27T19:00:00Z</td><td>Inghilterra - Premier League</td><td>Crystal Palace – Arsenal</td><td>0.131</td><td>0.226</td><td>0.641</td><td>D</td><td>valutata</td><td>0.2146</td></tr>
+<tr><td>2026-12-27T19:00:00Z</td><td>Inghilterra - Premier League</td><td>Crystal Palace – Arsenal</td><td>0.131</td><td>0.226</td><td>0.641</td><td>D</td><td>valutata</td><td>0.2146</td></tr>
+<tr><td>2026-12-27T18:30:00Z</td><td>Italia - Serie B</td><td>Sampdoria – Verona</td><td>0.356</td><td>0.293</td><td>0.349</td><td>A</td><td>valutata</td><td>0.2746</td></tr>
+<tr><td>2026-12-27T18:15:00Z</td><td>Belgio - Pro League</td><td>Mechelen – Waregem</td><td>0.399</td><td>0.234</td><td>0.365</td><td>H</td><td>valutata</td><td>0.2471</td></tr>
+<tr><td>2026-12-27T17:30:00Z</td><td>Belgio - Pro League</td><td>Gent – Antwerp</td><td>0.485</td><td>0.256</td><td>0.257</td><td>H</td><td>valutata</td><td>0.1652</td></tr>
+<tr><td>2026-12-27T16:30:00Z</td><td>Inghilterra - Premier League</td><td>Man United – Nott&#x27;m Forest</td><td>0.408</td><td>0.273</td><td>0.317</td><td>H</td><td>valutata</td><td>0.2253</td></tr>
+<tr><td>2026-12-27T16:30:00Z</td><td>Inghilterra - Premier League</td><td>Man United – Nott&#x27;m Forest</td><td>0.408</td><td>0.273</td><td>0.317</td><td>H</td><td>valutata</td><td>0.2253</td></tr>
+<tr><td>2026-12-27T16:15:00Z</td><td>Italia - Serie B</td><td>Cesena – Pisa</td><td>0.356</td><td>0.276</td><td>0.366</td><td>H</td><td>valutata</td><td>0.2741</td></tr>
+<tr><td>2026-12-27T15:30:00Z</td><td>Portogallo - Primeira Liga</td><td>Santa Clara – Estrela</td><td>0.526</td><td>0.261</td><td>0.212</td><td>H</td><td>valutata</td><td>0.1346</td></tr>
+<tr><td>2026-12-27T15:00:00Z</td><td>Belgio - Pro League</td><td>Genk – Lommel SK</td><td>0.528</td><td>0.242</td><td>0.228</td><td>A</td><td>valutata</td><td>0.4367</td></tr>
+<tr><td>2026-12-27T14:00:00Z</td><td>Inghilterra - Premier League</td><td>Coventry – Chelsea</td><td>0.189</td><td>0.210</td><td>0.599</td><td>A</td><td>valutata</td><td>0.0981</td></tr>
+<tr><td>2026-12-27T14:00:00Z</td><td>Inghilterra - Premier League</td><td>Coventry – Chelsea</td><td>0.189</td><td>0.210</td><td>0.599</td><td>A</td><td>valutata</td><td>0.0981</td></tr>
+<tr><td>2026-12-27T14:00:00Z</td><td>Italia - Serie B</td><td>Arezzo – Vicenza</td><td>0.446</td><td>0.277</td><td>0.275</td><td>D</td><td>valutata</td><td>0.1375</td></tr>
+<tr><td>2026-12-27T14:00:00Z</td><td>Italia - Serie B</td><td>Catanzaro – Empoli</td><td>0.598</td><td>0.216</td><td>0.184</td><td>D</td><td>valutata</td><td>0.1960</td></tr>
+<tr><td>2026-12-27T14:00:00Z</td><td>Italia - Serie B</td><td>Cremonese – Ascoli</td><td>0.457</td><td>0.273</td><td>0.268</td><td>D</td><td>valutata</td><td>0.1409</td></tr>
+<tr><td>2026-12-27T14:00:00Z</td><td>Italia - Serie B</td><td>Mantova – Padova</td><td>0.515</td><td>0.270</td><td>0.213</td><td>H</td><td>valutata</td><td>0.1399</td></tr>
+<tr><td>2026-12-27T14:00:00Z</td><td>Italia - Serie B</td><td>Sudtirol – Carrarese</td><td>0.396</td><td>0.317</td><td>0.286</td><td>A</td><td>valutata</td><td>0.3331</td></tr>
+<tr><td>2026-12-27T14:00:00Z</td><td>Italia - Serie B</td><td>Virtus Entella – Benevento</td><td>0.234</td><td>0.279</td><td>0.485</td><td>H</td><td>valutata</td><td>0.4110</td></tr>
+<tr><td>2026-12-27T12:30:00Z</td><td>Belgio - Pro League</td><td>Anderlecht – St Truiden</td><td>0.502</td><td>0.233</td><td>0.263</td><td>D</td><td>valutata</td><td>0.1612</td></tr>
+<tr><td>2026-12-27T12:00:00Z</td><td>Scozia - Premiership</td><td>Hearts – Hibernian</td><td>0.594</td><td>0.205</td><td>0.199</td><td>H</td><td>valutata</td><td>0.1020</td></tr>
+<tr><td>2026-12-27T11:30:00Z</td><td>Italia - Serie B</td><td>Modena – Palermo</td><td>0.391</td><td>0.288</td><td>0.320</td><td>D</td><td>valutata</td><td>0.1279</td></tr>
+<tr><td>2026-12-26T20:00:00Z</td><td>Inghilterra - Premier League</td><td>Newcastle – Man City</td><td>0.272</td><td>0.255</td><td>0.472</td><td>A</td><td>valutata</td><td>0.1761</td></tr>
+<tr><td>2026-12-26T20:00:00Z</td><td>Inghilterra - Premier League</td><td>Newcastle – Man City</td><td>0.272</td><td>0.255</td><td>0.472</td><td>A</td><td>valutata</td><td>0.1761</td></tr>
+<tr><td>2026-12-26T19:45:00Z</td><td>Belgio - Pro League</td><td>RAAL La Louviere – Beveren</td><td>0.404</td><td>0.258</td><td>0.336</td><td>A</td><td>valutata</td><td>0.3019</td></tr>
+<tr><td>2026-12-26T19:45:00Z</td><td>Belgio - Pro League</td><td>Standard – St. Gilloise</td><td>0.150</td><td>0.252</td><td>0.597</td><td>A</td><td>valutata</td><td>0.0921</td></tr>
+<tr><td>2026-12-26T17:45:00Z</td><td>Scozia - Premiership</td><td>Kilmarnock – Rangers</td><td>0.157</td><td>0.179</td><td>0.663</td><td>A</td><td>valutata</td><td>0.0691</td></tr>
+<tr><td>2026-12-26T17:30:00Z</td><td>Inghilterra - Premier League</td><td>Hull – Liverpool</td><td>0.385</td><td>0.303</td><td>0.311</td><td>D</td><td>valutata</td><td>0.1226</td></tr>
+<tr><td>2026-12-26T17:30:00Z</td><td>Inghilterra - Premier League</td><td>Hull – Liverpool</td><td>0.385</td><td>0.303</td><td>0.311</td><td>D</td><td>valutata</td><td>0.1226</td></tr>
+<tr><td>2026-12-26T17:15:00Z</td><td>Belgio - Pro League</td><td>Oud-Heverlee Leuven – Westerlo</td><td>0.392</td><td>0.255</td><td>0.352</td><td>D</td><td>valutata</td><td>0.1390</td></tr>
+<tr><td>2026-12-26T16:15:00Z</td><td>Italia - Serie B</td><td>Avellino – Juve Stabia</td><td>0.456</td><td>0.289</td><td>0.254</td><td>H</td><td>valutata</td><td>0.1800</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - Premier League</td><td>Everton – Sunderland</td><td>0.416</td><td>0.325</td><td>0.257</td><td>A</td><td>valutata</td><td>0.3624</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - Premier League</td><td>Fulham – Brighton</td><td>0.263</td><td>0.297</td><td>0.438</td><td>A</td><td>valutata</td><td>0.1924</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - Premier League</td><td>Ipswich – Brentford</td><td>0.150</td><td>0.204</td><td>0.644</td><td>D</td><td>valutata</td><td>0.2192</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - Premier League</td><td>Tottenham – Bournemouth</td><td>0.352</td><td>0.285</td><td>0.362</td><td>H</td><td>valutata</td><td>0.2755</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Belgio - Pro League</td><td>Kortrijk – Cercle Brugge</td><td>0.262</td><td>0.249</td><td>0.488</td><td>A</td><td>valutata</td><td>0.1654</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - Premier League</td><td>Everton – Sunderland</td><td>0.416</td><td>0.325</td><td>0.257</td><td>A</td><td>valutata</td><td>0.3624</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - Premier League</td><td>Fulham – Brighton</td><td>0.263</td><td>0.297</td><td>0.438</td><td>A</td><td>valutata</td><td>0.1924</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - Premier League</td><td>Ipswich – Brentford</td><td>0.150</td><td>0.204</td><td>0.644</td><td>D</td><td>valutata</td><td>0.2192</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - Premier League</td><td>Tottenham – Bournemouth</td><td>0.352</td><td>0.285</td><td>0.362</td><td>H</td><td>valutata</td><td>0.2755</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - Championship</td><td>Blackburn – Birmingham</td><td>0.342</td><td>0.288</td><td>0.369</td><td>A</td><td>valutata</td><td>0.2573</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - Championship</td><td>Cardiff – Millwall</td><td>0.388</td><td>0.245</td><td>0.365</td><td>A</td><td>valutata</td><td>0.2769</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - Championship</td><td>Charlton – Southampton</td><td>0.238</td><td>0.255</td><td>0.505</td><td>H</td><td>valutata</td><td>0.4177</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - Championship</td><td>Lincoln – West Brom</td><td>0.245</td><td>0.279</td><td>0.474</td><td>D</td><td>valutata</td><td>0.1427</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - Championship</td><td>Portsmouth – Watford</td><td>0.474</td><td>0.278</td><td>0.246</td><td>D</td><td>valutata</td><td>0.1432</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - Championship</td><td>Preston – Derby</td><td>0.392</td><td>0.282</td><td>0.325</td><td>D</td><td>valutata</td><td>0.1299</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - Championship</td><td>QPR – Bristol City</td><td>0.499</td><td>0.255</td><td>0.244</td><td>D</td><td>valutata</td><td>0.1547</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - Championship</td><td>Stoke – Wrexham</td><td>0.388</td><td>0.284</td><td>0.327</td><td>A</td><td>valutata</td><td>0.3013</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - Championship</td><td>West Ham – Norwich</td><td>0.558</td><td>0.207</td><td>0.233</td><td>D</td><td>valutata</td><td>0.1835</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - Championship</td><td>Wolves – Swansea</td><td>0.566</td><td>0.237</td><td>0.195</td><td>D</td><td>valutata</td><td>0.1798</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League One</td><td>Bradford – Stockport</td><td>0.333</td><td>0.304</td><td>0.361</td><td>A</td><td>valutata</td><td>0.2595</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League One</td><td>Burton – Sheffield Weds</td><td>0.299</td><td>0.262</td><td>0.437</td><td>D</td><td>valutata</td><td>0.1405</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League One</td><td>Doncaster – Wigan</td><td>0.382</td><td>0.299</td><td>0.318</td><td>H</td><td>valutata</td><td>0.2417</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League One</td><td>Huddersfield – Blackpool</td><td>0.565</td><td>0.230</td><td>0.204</td><td>D</td><td>valutata</td><td>0.1806</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League One</td><td>Leicester – AFC Wimbledon</td><td>0.609</td><td>0.226</td><td>0.163</td><td>H</td><td>valutata</td><td>0.0896</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League One</td><td>Luton – Bromley</td><td>0.775</td><td>0.139</td><td>0.085</td><td>H</td><td>valutata</td><td>0.0288</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League One</td><td>Mansfield – Barnsley</td><td>0.520</td><td>0.234</td><td>0.244</td><td>A</td><td>valutata</td><td>0.4206</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League One</td><td>Milton Keynes Dons – Leyton Orient</td><td>0.486</td><td>0.233</td><td>0.279</td><td>H</td><td>valutata</td><td>0.1711</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League One</td><td>Notts County – Cambridge</td><td>0.538</td><td>0.274</td><td>0.186</td><td>H</td><td>valutata</td><td>0.1237</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League One</td><td>Oxford – Plymouth</td><td>0.595</td><td>0.212</td><td>0.191</td><td>A</td><td>valutata</td><td>0.5041</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League One</td><td>Peterboro – Wycombe</td><td>0.327</td><td>0.241</td><td>0.430</td><td>H</td><td>valutata</td><td>0.3185</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League One</td><td>Stevenage – Reading</td><td>0.348</td><td>0.302</td><td>0.348</td><td>A</td><td>valutata</td><td>0.2732</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League Two</td><td>Barnet – Colchester</td><td>0.529</td><td>0.253</td><td>0.216</td><td>H</td><td>valutata</td><td>0.1339</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League Two</td><td>Bristol Rvs – Walsall</td><td>0.313</td><td>0.271</td><td>0.415</td><td>A</td><td>valutata</td><td>0.2201</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League Two</td><td>Cheltenham – Port Vale</td><td>0.302</td><td>0.242</td><td>0.455</td><td>D</td><td>valutata</td><td>0.1492</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League Two</td><td>Chesterfield – Northampton</td><td>0.557</td><td>0.272</td><td>0.170</td><td>H</td><td>valutata</td><td>0.1123</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League Two</td><td>Crawley Town – Gillingham</td><td>0.371</td><td>0.282</td><td>0.345</td><td>D</td><td>valutata</td><td>0.1289</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League Two</td><td>Exeter – Newport County</td><td>0.475</td><td>0.318</td><td>0.206</td><td>A</td><td>valutata</td><td>0.4276</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League Two</td><td>Fleetwood Town – Crewe</td><td>0.427</td><td>0.277</td><td>0.295</td><td>D</td><td>valutata</td><td>0.1349</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League Two</td><td>Oldham – York</td><td>0.389</td><td>0.258</td><td>0.352</td><td>H</td><td>valutata</td><td>0.2485</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League Two</td><td>Rotherham – Rochdale</td><td>0.469</td><td>0.223</td><td>0.307</td><td>A</td><td>valutata</td><td>0.3499</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League Two</td><td>Salford – Grimsby</td><td>0.424</td><td>0.261</td><td>0.313</td><td>D</td><td>valutata</td><td>0.1393</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League Two</td><td>Shrewsbury – Swindon</td><td>0.325</td><td>0.260</td><td>0.414</td><td>A</td><td>valutata</td><td>0.2246</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - League Two</td><td>Tranmere – Accrington</td><td>0.398</td><td>0.265</td><td>0.335</td><td>H</td><td>valutata</td><td>0.2368</td></tr>
 <tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - National League</td><td>Barrow – Fylde</td><td>0.600</td><td>0.208</td><td>0.191</td><td></td><td>in attesa di esito</td><td></td></tr>
 <tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - National League</td><td>Boreham Wood – Wealdstone</td><td>0.722</td><td>0.150</td><td>0.126</td><td>D</td><td>valutata</td><td>0.2691</td></tr>
 <tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - National League</td><td>Gateshead – Carlisle</td><td>0.170</td><td>0.194</td><td>0.634</td><td>A</td><td>valutata</td><td>0.0813</td></tr>
@@ -91,23 +124,24 @@
 <tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - National League</td><td>Solihull – Tamworth</td><td>0.453</td><td>0.225</td><td>0.321</td><td>H</td><td>valutata</td><td>0.2010</td></tr>
 <tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - National League</td><td>Southend – Hornchurch</td><td>0.677</td><td>0.190</td><td>0.131</td><td>H</td><td>valutata</td><td>0.0607</td></tr>
 <tr><td>2026-12-26T15:00:00Z</td><td>Inghilterra - National League</td><td>Yeovil – Sutton</td><td>0.499</td><td>0.248</td><td>0.252</td><td>H</td><td>valutata</td><td>0.1571</td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Scozia - Premiership</td><td>Celtic – Motherwell</td><td>0.682</td><td>0.184</td><td>0.133</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Scozia - Premiership</td><td>Dundee – St Mirren</td><td>0.440</td><td>0.250</td><td>0.309</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Scozia - Premiership</td><td>Falkirk – Dundee United</td><td>0.502</td><td>0.241</td><td>0.256</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Scozia - Premiership</td><td>St Johnstone – Aberdeen</td><td>0.426</td><td>0.244</td><td>0.329</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Scozia - Championship</td><td>Dunfermline – Raith Rvs</td><td>0.473</td><td>0.307</td><td>0.218</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Scozia - Championship</td><td>Livingston – Stenhousemuir</td><td>0.601</td><td>0.253</td><td>0.144</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Scozia - Championship</td><td>Partick – Queens Park</td><td>0.693</td><td>0.215</td><td>0.090</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Scozia - League One</td><td>Cove Rangers – Peterhead</td><td>0.515</td><td>0.258</td><td>0.225</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Scozia - League One</td><td>East Kilbride – Queen of Sth</td><td>0.734</td><td>0.161</td><td>0.104</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Scozia - League One</td><td>Hamilton – Airdrie Utd</td><td>0.451</td><td>0.316</td><td>0.232</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Scozia - League Two</td><td>Dumbarton – Clyde</td><td>0.223</td><td>0.219</td><td>0.556</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Scozia - League Two</td><td>Kelty Hearts – Stirling</td><td>0.397</td><td>0.241</td><td>0.360</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T15:00:00Z</td><td>Scozia - League Two</td><td>Spartans – Edinburgh City</td><td>0.568</td><td>0.213</td><td>0.217</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T12:30:00Z</td><td>Belgio - Pro League</td><td>Club Brugge – Charleroi</td><td>0.695</td><td>0.172</td><td>0.131</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T12:30:00Z</td><td>Inghilterra - Premier League</td><td>Aston Villa – Leeds</td><td>0.405</td><td>0.288</td><td>0.305</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T12:30:00Z</td><td>Inghilterra - Championship</td><td>Bolton – Burnley</td><td>0.401</td><td>0.227</td><td>0.370</td><td></td><td>in attesa di esito</td><td></td></tr>
-<tr><td>2026-12-26T12:30:00Z</td><td>Inghilterra - Championship</td><td>Sheffield United – Middlesbrough</td><td>0.374</td><td>0.267</td><td>0.358</td><td></td><td>in attesa di esito</td><td></td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Scozia - Premiership</td><td>Celtic – Motherwell</td><td>0.682</td><td>0.184</td><td>0.133</td><td>D</td><td>valutata</td><td>0.2419</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Scozia - Premiership</td><td>Dundee – St Mirren</td><td>0.440</td><td>0.250</td><td>0.309</td><td>H</td><td>valutata</td><td>0.2047</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Scozia - Premiership</td><td>Falkirk – Dundee United</td><td>0.502</td><td>0.241</td><td>0.256</td><td>A</td><td>valutata</td><td>0.4030</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Scozia - Premiership</td><td>St Johnstone – Aberdeen</td><td>0.426</td><td>0.244</td><td>0.329</td><td>A</td><td>valutata</td><td>0.3160</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Scozia - Championship</td><td>Dunfermline – Raith Rvs</td><td>0.473</td><td>0.307</td><td>0.218</td><td>H</td><td>valutata</td><td>0.1626</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Scozia - Championship</td><td>Livingston – Stenhousemuir</td><td>0.601</td><td>0.253</td><td>0.144</td><td>H</td><td>valutata</td><td>0.0897</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Scozia - Championship</td><td>Partick – Queens Park</td><td>0.693</td><td>0.215</td><td>0.090</td><td>H</td><td>valutata</td><td>0.0511</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Scozia - League One</td><td>Cove Rangers – Peterhead</td><td>0.515</td><td>0.258</td><td>0.225</td><td>A</td><td>valutata</td><td>0.4325</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Scozia - League One</td><td>East Kilbride – Queen of Sth</td><td>0.734</td><td>0.161</td><td>0.104</td><td>H</td><td>valutata</td><td>0.0406</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Scozia - League One</td><td>Hamilton – Airdrie Utd</td><td>0.451</td><td>0.316</td><td>0.232</td><td>D</td><td>valutata</td><td>0.1287</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Scozia - League Two</td><td>Dumbarton – Clyde</td><td>0.223</td><td>0.219</td><td>0.556</td><td>D</td><td>valutata</td><td>0.1800</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Scozia - League Two</td><td>Kelty Hearts – Stirling</td><td>0.397</td><td>0.241</td><td>0.360</td><td>H</td><td>valutata</td><td>0.2463</td></tr>
+<tr><td>2026-12-26T15:00:00Z</td><td>Scozia - League Two</td><td>Spartans – Edinburgh City</td><td>0.568</td><td>0.213</td><td>0.217</td><td>H</td><td>valutata</td><td>0.1168</td></tr>
+<tr><td>2026-12-26T12:30:00Z</td><td>Inghilterra - Premier League</td><td>Aston Villa – Leeds</td><td>0.405</td><td>0.288</td><td>0.305</td><td>H</td><td>valutata</td><td>0.2232</td></tr>
+<tr><td>2026-12-26T12:30:00Z</td><td>Belgio - Pro League</td><td>Club Brugge – Charleroi</td><td>0.695</td><td>0.172</td><td>0.131</td><td>D</td><td>valutata</td><td>0.2505</td></tr>
+<tr><td>2026-12-26T12:30:00Z</td><td>Inghilterra - Premier League</td><td>Aston Villa – Leeds</td><td>0.405</td><td>0.288</td><td>0.305</td><td>H</td><td>valutata</td><td>0.2232</td></tr>
+<tr><td>2026-12-26T12:30:00Z</td><td>Inghilterra - Championship</td><td>Bolton – Burnley</td><td>0.401</td><td>0.227</td><td>0.370</td><td>H</td><td>valutata</td><td>0.2480</td></tr>
+<tr><td>2026-12-26T12:30:00Z</td><td>Inghilterra - Championship</td><td>Sheffield United – Middlesbrough</td><td>0.374</td><td>0.267</td><td>0.358</td><td>H</td><td>valutata</td><td>0.2598</td></tr>
 <tr><td>2026-12-26T12:30:00Z</td><td>Inghilterra - National League</td><td>Aldershot – Woking</td><td>0.358</td><td>0.240</td><td>0.401</td><td>A</td><td>valutata</td><td>0.2436</td></tr>
 <tr><td>2026-12-26T12:30:00Z</td><td>Inghilterra - National League</td><td>Eastleigh – Worthing</td><td>0.310</td><td>0.216</td><td>0.473</td><td>H</td><td>valutata</td><td>0.3496</td></tr>
 <tr><td>2026-12-23T19:45:00Z</td><td>Scozia - Championship</td><td>Ayr – Morton</td><td>0.495</td><td>0.280</td><td>0.224</td><td>H</td><td>valutata</td><td>0.1523</td></tr>
@@ -280,38 +314,4 @@
 <tr><td>2026-12-19T14:00:00Z</td><td>Italia - Serie B</td><td>Vicenza – Sudtirol</td><td>0.318</td><td>0.270</td><td>0.411</td><td>A</td><td>valutata</td><td>0.2240</td></tr>
 <tr><td>2026-12-19T13:00:00Z</td><td>Spagna - La Liga</td><td>Sevilla – Santander</td><td>0.585</td><td>0.198</td><td>0.215</td><td>H</td><td>valutata</td><td>0.1090</td></tr>
 <tr><td>2026-12-19T13:00:00Z</td><td>Spagna - Segunda</td><td>Sabadell – Las Palmas</td><td>0.345</td><td>0.335</td><td>0.318</td><td>H</td><td>valutata</td><td>0.2648</td></tr>
-<tr><td>2026-12-19T13:00:00Z</td><td>Turchia - Süper Lig</td><td>Buyuksehyr – Erzurumspor</td><td>0.697</td><td>0.201</td><td>0.101</td><td>D</td><td>valutata</td><td>0.2480</td></tr>
-<tr><td>2026-12-19T12:30:00Z</td><td>Inghilterra - Premier League</td><td>Brentford – Newcastle</td><td>0.495</td><td>0.252</td><td>0.252</td><td>A</td><td>valutata</td><td>0.4018</td></tr>
-<tr><td>2026-12-19T12:30:00Z</td><td>Inghilterra - Premier League</td><td>Brentford – Newcastle</td><td>0.495</td><td>0.252</td><td>0.252</td><td>A</td><td>valutata</td><td>0.4018</td></tr>
-<tr><td>2026-12-19T12:30:00Z</td><td>Inghilterra - Championship</td><td>Birmingham – West Ham</td><td>0.399</td><td>0.239</td><td>0.360</td><td>A</td><td>valutata</td><td>0.2844</td></tr>
-<tr><td>2026-12-19T12:30:00Z</td><td>Inghilterra - Championship</td><td>Bristol City – Cardiff</td><td>0.465</td><td>0.238</td><td>0.295</td><td>A</td><td>valutata</td><td>0.3562</td></tr>
-<tr><td>2026-12-19T12:30:00Z</td><td>Inghilterra - Championship</td><td>Millwall – Charlton</td><td>0.520</td><td>0.272</td><td>0.207</td><td>D</td><td>valutata</td><td>0.1567</td></tr>
-<tr><td>2026-12-19T12:30:00Z</td><td>Inghilterra - Championship</td><td>Swansea – Preston</td><td>0.537</td><td>0.248</td><td>0.214</td><td>D</td><td>valutata</td><td>0.1672</td></tr>
-<tr><td>2026-12-19T12:30:00Z</td><td>Inghilterra - Championship</td><td>Watford – Bolton</td><td>0.375</td><td>0.243</td><td>0.380</td><td>H</td><td>valutata</td><td>0.2677</td></tr>
-<tr><td>2026-12-19T12:30:00Z</td><td>Inghilterra - League One</td><td>Barnsley – Huddersfield</td><td>0.281</td><td>0.239</td><td>0.479</td><td>A</td><td>valutata</td><td>0.1747</td></tr>
-<tr><td>2026-12-19T12:30:00Z</td><td>Inghilterra - League One</td><td>Sheffield Weds – Luton</td><td>0.420</td><td>0.247</td><td>0.331</td><td>D</td><td>valutata</td><td>0.1435</td></tr>
-<tr><td>2026-12-19T12:30:00Z</td><td>Inghilterra - League Two</td><td>Northampton – Exeter</td><td>0.224</td><td>0.464</td><td>0.311</td><td>D</td><td>valutata</td><td>0.0736</td></tr>
-<tr><td>2026-12-19T12:30:00Z</td><td>Inghilterra - National League</td><td>Boston Utd – Yeovil</td><td>0.367</td><td>0.259</td><td>0.372</td><td>A</td><td>valutata</td><td>0.2644</td></tr>
-<tr><td>2026-12-19T12:30:00Z</td><td>Inghilterra - National League</td><td>Hornchurch – Harrogate</td><td>0.192</td><td>0.214</td><td>0.593</td><td>D</td><td>valutata</td><td>0.1944</td></tr>
-<tr><td>2026-12-19T12:30:00Z</td><td>Inghilterra - National League</td><td>Sutton – Kidderminster</td><td>0.352</td><td>0.299</td><td>0.348</td><td>A</td><td>valutata</td><td>0.2746</td></tr>
-<tr><td>2026-12-19T12:30:00Z</td><td>Inghilterra - National League</td><td>Woking – Eastleigh</td><td>0.530</td><td>0.234</td><td>0.234</td><td>H</td><td>valutata</td><td>0.1379</td></tr>
-<tr><td>2026-12-19T12:00:00Z</td><td>Germania - 2. Bundesliga</td><td>Karlsruhe – Dresden</td><td>0.385</td><td>0.236</td><td>0.377</td><td>A</td><td>valutata</td><td>0.2679</td></tr>
-<tr><td>2026-12-19T12:00:00Z</td><td>Germania - 2. Bundesliga</td><td>St Pauli – Hertha</td><td>0.347</td><td>0.286</td><td>0.366</td><td>A</td><td>valutata</td><td>0.2607</td></tr>
-<tr><td>2026-12-19T12:00:00Z</td><td>Germania - 2. Bundesliga</td><td>Wolfsburg – Bielefeld</td><td>0.613</td><td>0.206</td><td>0.179</td><td>D</td><td>valutata</td><td>0.2041</td></tr>
-<tr><td>2026-12-19T10:30:00Z</td><td>Turchia - Süper Lig</td><td>Konyaspor – Eyupspor</td><td>0.548</td><td>0.274</td><td>0.177</td><td>H</td><td>valutata</td><td>0.1178</td></tr>
-<tr><td>2026-12-17T20:00:00Z</td><td>Inghilterra - League Two</td><td>Crewe – Salford</td><td>0.366</td><td>0.271</td><td>0.362</td><td>D</td><td>valutata</td><td>0.1328</td></tr>
-<tr><td>2026-12-16T17:00:00Z</td><td>Grecia - Super League</td><td>Atromitos – AEK</td><td>0.126</td><td>0.258</td><td>0.614</td><td>A</td><td>valutata</td><td>0.0821</td></tr>
-<tr><td>2026-12-14T20:15:00Z</td><td>Portogallo - Primeira Liga</td><td>Benfica – Sp Braga</td><td>0.653</td><td>0.188</td><td>0.158</td><td>H</td><td>valutata</td><td>0.0725</td></tr>
-<tr><td>2026-12-14T20:00:00Z</td><td>Inghilterra - Premier League</td><td>Hull – Tottenham</td><td>0.508</td><td>0.287</td><td>0.204</td><td>H</td><td>valutata</td><td>0.1418</td></tr>
-<tr><td>2026-12-14T20:00:00Z</td><td>Inghilterra - Premier League</td><td>Hull – Tottenham</td><td>0.508</td><td>0.287</td><td>0.204</td><td>H</td><td>valutata</td><td>0.1418</td></tr>
-<tr><td>2026-12-14T20:00:00Z</td><td>Spagna - La Liga</td><td>Espanol – Celta</td><td>0.369</td><td>0.300</td><td>0.329</td><td>D</td><td>valutata</td><td>0.1227</td></tr>
-<tr><td>2026-12-14T19:45:00Z</td><td>Italia - Serie A</td><td>Juventus – Monza</td><td>0.708</td><td>0.172</td><td>0.119</td><td>A</td><td>valutata</td><td>0.6389</td></tr>
-<tr><td>2026-12-14T19:45:00Z</td><td>Francia - Ligue 2</td><td>Sochaux – Montpellier</td><td>0.173</td><td>0.318</td><td>0.507</td><td>D</td><td>valutata</td><td>0.1439</td></tr>
-<tr><td>2026-12-14T19:45:00Z</td><td>Italia - Serie A</td><td>Juventus – Monza</td><td>0.708</td><td>0.172</td><td>0.119</td><td>A</td><td>valutata</td><td>0.6389</td></tr>
-<tr><td>2026-12-14T19:30:00Z</td><td>Spagna - Segunda</td><td>Eldense – Andorra</td><td>0.423</td><td>0.252</td><td>0.324</td><td>A</td><td>valutata</td><td>0.3177</td></tr>
-<tr><td>2026-12-14T17:30:00Z</td><td>Italia - Serie A</td><td>Atalanta – Genoa</td><td>0.568</td><td>0.230</td><td>0.200</td><td>H</td><td>valutata</td><td>0.1130</td></tr>
-<tr><td>2026-12-14T17:30:00Z</td><td>Italia - Serie A</td><td>Atalanta – Genoa</td><td>0.568</td><td>0.230</td><td>0.200</td><td>H</td><td>valutata</td><td>0.1130</td></tr>
-<tr><td>2026-12-14T17:00:00Z</td><td>Grecia - Super League</td><td>Kifisia – OFI Crete</td><td>0.402</td><td>0.281</td><td>0.315</td><td>D</td><td>valutata</td><td>0.1308</td></tr>
-<tr><td>2026-12-14T17:00:00Z</td><td>Turchia - Süper Lig</td><td>Gaziantep – Besiktas</td><td>0.189</td><td>0.242</td><td>0.568</td><td>A</td><td>valutata</td><td>0.1110</td></tr>
-<tr><td>2026-12-13T20:30:00Z</td><td>Portogallo - Primeira Liga</td><td>Porto – Estrela</td><td>0.817</td><td>0.124</td><td>0.057</td><td>H</td><td>valutata</td><td>0.0182</td></tr>
 </table></div></main></body></html>
